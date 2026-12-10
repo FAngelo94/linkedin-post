@@ -1,0 +1,26 @@
+Un cliente mi ha chiesto: "Se scegliamo Anthropic, poi restiamo legati a loro per sempre?"
+
+No, e il motivo è più semplice di quanto si pensi.
+
+Per un'applicazione, un modello come Claude è un indirizzo a cui mandare una richiesta.
+
+In pratica:
+- il vostro server prepara un messaggio con istruzioni, contesto e domanda dell'utente
+- lo manda all'API di Anthropic insieme a una chiave e al nome del modello
+- riceve indietro del testo e decide cosa farne
+
+Cambiare fornitore vuol dire cambiare indirizzo, chiave e qualche riga di codice.
+
+Dove sta allora il lavoro vero?
+In tutto quello che c'è attorno:
+- quali dati passare al modello e quali no
+- cosa fare quando risponde male o non risponde proprio
+- log e costi di ogni richiesta
+
+Se questa parte è fatta bene, il modello si cambia come il fornitore della luce.
+I fili in casa restano gli stessi.
+
+Il consiglio che gli ho dato quindi? 
+Partire da uno qualsiasi per ora, e costruire tutto in modo da poterlo cambiare domani.
+
+Chi ha già cambiato modello in un progetto in produzione, quanto vi è costato davvero?

@@ -1,2 +1,5 @@
 .env
 service-account.json
+
+# File temporanei per generare le immagini dei post
+.tmp-img/

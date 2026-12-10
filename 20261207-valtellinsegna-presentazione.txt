@@ -1,0 +1,29 @@
+Il progetto con cui ho vinto l'Hackathon Valtellina è nato in 4 ore.
+Adesso viene la parte difficile.
+
+Parte da una scena che in Valtellina si ripete ogni stagione: qualcuno che rispiega le stesse cose da capo.
+
+Come si usa la cassa.
+Come si prepara la sala.
+Come si rifà una camera per gli ospiti.
+
+Arrivano persone nuove, si formano, la stagione finisce e l'anno dopo si ricomincia.
+E spesso a formarle è il titolare, proprio nei giorni in cui ha meno tempo.
+
+Il progetto si chiama Valtellinsegna (nome scelto per strizzare l'occhio agli organizzatori, verrà cambiato prima di farlo vedere al primo cliente).
+
+Chi conosce il lavoro lo spiega a voce e scatta delle foto nei momenti chiave, l'AI lo trasforma in una guida che il nuovo arrivato consulta dal telefono.
+Niente testi da scrivere, niente video da montare.
+
+I paletti di partenza:
+- deve costare meno delle mattinate perse a spiegare
+- deve saperla usare chiunque, su qualunque telefono
+- chi arriva deve poterla leggere nella sua lingua
+
+A che punto è?
+La demo funziona, ma è una demo: bisogna evitare che l'AI si inventi passaggi, decidere chi può entrare e quanto può usarla, rendere le schermate più chiare e provarla davvero in un albergo o struttura simile.
+
+La distanza tra "funziona sul palco" e "la usa un albergo ad agosto" è il lavoro che faccio ogni giorno per i clienti.
+Stavolta il cliente sono io.
+
+Lavorate con personale stagionale, o conoscete qualcuno che lo fa? Come vengono formate oggi le nuove persone?

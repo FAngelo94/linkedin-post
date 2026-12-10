@@ -1,0 +1,28 @@
+Al cliente non cambia niente come organizzo il lavoro.
+Finché non arriva il giorno in cui cambia tutto.
+
+Una delle paure che mi sono sentito dire sul rivolgersi a un freelancer, invece che a un dipendente o a un'agenzia?
+Se se ne va, si porta via tutto quello che sa del progetto.
+
+Paura legittima, per carità.
+Un incidente, una malattia, un imprevisto in famiglia: non ho un collega che domani mattina prende il mio posto.
+
+Ma la soluzione c'è.
+Con ogni nuovo cliente, fin dal primo giorno, imposto il lavoro in modo che possa fare a meno di me.
+
+In pratica, ad esempio:
+- dominio, server e account dei servizi sono intestati a lui, non a me
+- il codice sta in uno spazio suo, dove io lavoro come ospite
+- le password le ha lui, in un posto che sa ritrovare
+- quello che faccio lo scrivo, sopratutto le scelte, così chi arriva dopo sa da dove ripartire
+
+Se mi dovessi fermare all'improvviso, il cliente può chiamare un altro sviluppatore e ripartire in pochi giorni, non in mesi.
+
+E c'è anche un motivo più mio.
+Voglio che chi lavora con me resti perché è soddisfatto.
+Non perché ha paura di perdere tutto quello che ha costruito fino a quel momento.
+
+Tenersi un fornitore solo perché è l'unico ad avere le chiavi di casa non è una collaborazione.
+È un ostaggio con fattura mensile.
+
+Se oggi il vostro sviluppatore sparisse, sapreste dove sono le chiavi?
