@@ -1,0 +1,25 @@
+"I siti fatti con l'IA sono tutti uguali."
+
+È una delle critiche che leggo più spesso in questi mesi.
+E in parte è vero: componenti che si somigliano, colori simili, stesse sezioni.
+
+Però alle volte mi capita di usare certi siti pre-IA che mi fanno pensare che non è poi così male avere siti simili tra loro.
+Se almeno trovo più facilmente quello che cerco.
+
+I primi 2 esempi che mi vengono in mente sono:
+- eBay, dove in alto ci sono troppe voci, tutte anonime, e nessuna salta all'occhio più delle altre
+- Vinted, dove per entrare con la propria email, dopo un po' che non ci vado, bisogna cliccare "Iscriviti | Accedi", poi "Hai già un account? Accedi", poi "Accedi con email", e solo allora arriva il form
+
+Quattro schermate per arrivare a email e password.
+
+Adesso, non mi auguro che tutti i siti si standardizzino, è bello avere varietà.
+Anch'io quando sviluppo qualcosa cerco di dare un'impronta unica, a partire dal mio sito personale.
+
+Ma un sito prima deve essere facile da usare per chi ci entra, poi deve distinguersi.
+
+Se chi entra nel vostro sito non trova abbastanza facilmente quello che cerca, avete perso un cliente prima ancora di presentarvi.
+
+In ogni auto il freno sta nello stesso posto.
+E nessuno ha mai chiesto di spostarlo.
+
+Qual è il sito che usate spesso e che ogni volta vi fa perdere tempo?

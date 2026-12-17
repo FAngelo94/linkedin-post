@@ -1,0 +1,24 @@
+"Dormite un po' a Natale, perché il prossimo anno sembrerà 10 volte quest'anno."
+
+Lo ha detto Jack Clark, cofondatore di Anthropic, in un'intervista a Sky News, parlando di un'IA che nel 2027 inizierà a fare ricerca scientifica e a muovere robot.
+
+Di solito sono titubante su queste uscite, perché arrivano dalle stesse aziende che guadagnano dall'hype che creano.
+
+Ma se penso a quanto è migliorato Claude quest'anno, forse il consiglio di Jack Clark ha un senso.
+
+Ragazzi, a gennaio io scrivevo ancora codice a mano e l'IA dovevo imboccarla passo passo.
+Adesso pianifica da sola interi flussi di lavoro.
+Si collega a un server remoto, prepara l'ambiente di sviluppo, installa i programmi e porta avanti più attività senza che io debba intervenire.
+E usa il browser come fareste voi, con mouse e tastiera.
+
+Potrei fare altri esempi, ma il succo è che quest'anno ho visto un progresso enorme.
+
+E non cambia solo il mio lavoro, cambiano anche i conti di chi un software lo deve comprare.
+Funzionalità che a gennaio richiedevano settimane, oggi a volte richiedono giorni.
+
+Se avete un progetto rimasto nel cassetto perché un anno fa sembrava troppo costoso, forse vale la pena rifare i conti.
+
+Se il 2027 sarà davvero 10 volte quest'anno, non lo so.
+Ma il consiglio di dormire a Natale sicuramente lo seguirò poco, ho troppe cose da voler portare avanti!
+
+Voi come lo vedete il 2027?

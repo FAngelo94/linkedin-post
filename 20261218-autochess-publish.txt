@@ -1,0 +1,18 @@
+Come far conoscere un gioco appena pubblicato sul Play Store?
+
+Una buona idea sarebbe pubblicare video brevi delle partite su Instagram e TikTok.
+Ma chi ha il tempo di farlo tutti i giorni?
+
+Così ho usato Claude per automatizzare tutto il processo:
+
+1. Claude fa giocare dei bot tra loro e registra lo schermo dell'emulatore sul pc.
+2. I video vengono tagliati in automatico e montati in clip brevi, con commenti scritti e vocali.
+3. Un job programmato ogni giorno carica le clip su Instagram attraverso le API di Facebook Business.
+4. Su TikTok le API si sono rivelate più complesse da usare, quindi ho provato Claude sul browser: carica i video direttamente sulla piattaforma e ne programma uno al giorno. Per ora ha coperto i prossimi 15 giorni.
+
+Per chi non lo sapesse, Autochess of Ages per me è semplicemente un laboratorio a cielo aperto.
+Che diventi famoso o meno poco importa, è una scusa per sperimentare e imparare nuove tecniche di automazione.
+
+E quello che imparo qui, prima o poi, mi torna utile per i progetti dei miei clienti.
+
+Link nei commenti 👇
